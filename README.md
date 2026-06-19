@@ -58,13 +58,14 @@ Este proyecto es una **plataforma de renta de autos distribuida** donde cada alu
 
 | #  | Servicio | API Responsable | Alumno |
 |----|----------|---------------|--------|
-| 1  | **Catálogo de Autos** | `GET /autos`, `GET /autos/{id}` | [Nombre] |
-| 2  | **Reservas** | `POST /reservas`, `GET /reservas/{userId}` | [Nombre] |
-| 3  | **Usuarios** | `GET /usuarios/{id}`, `POST /usuarios` | [Nombre] |
-| 4  | **Pagos** | `POST /pagos`, `GET /pagos/{reservationId}` | [Nombre] |
-| 5  | **Ubicación/Flota** | `GET /ubicaciones`, `POST /ubicaciones/{autoId}` | [Nombre] |
-| 6  | **Reviews/Calificación** | `POST /reviews`, `GET /autos/{id}/reviews` | [Nombre] |
-| 7  | **Notificaciones** | `POST /notificaciones`, `GET /notificaciones/{userId}` | [Nombre] |
+| 0  | **BD** | `GET /autos`, `GET /autos/{id}` | [orlando/Milan/Hugo] |
+| 1  | **Catálogo de Autos** | `GET /autos`, `GET /autos/{id}` | [Firo/Tere/Karen] |
+| 2  | **Reservas** | `POST /reservas`, `GET /reservas/{userId}` | [Rodrigo/Justin] |
+| 3  | **Usuarios** | `GET /usuarios/{id}`, `POST /usuarios` | [Rodrigo/Justin] |
+| 4  | **Pagos** | `POST /pagos`, `GET /pagos/{reservationId}` | jorge/bryan |
+| 5  | **Ubicación/Flota** | `GET /ubicaciones`, `POST /ubicaciones/{autoId}` | [Firo/Tere/Karen] |
+| 6  | **Reviews/Calificación** | `POST /reviews`, `GET /autos/{id}/reviews` | Itzel/Emma |
+| 7  | **Notificaciones** | `POST /notificaciones`, `GET /notificaciones/{userId}` | jorge/bryan] |
 
 👉 **Para saber qué servicio desarrollar, ve a [services_list.md](services_list.md)**
 
